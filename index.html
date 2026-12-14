@@ -2005,7 +2005,7 @@ const SOH_PENDING_INBOUND = [{name:"MALAYSIA PROSPERITY",built:"2011",manager:"S
 // import_soh_plan_excel.py가 매번 통째로 갈아끼움. 명단 멤버십 자체도 이제 이
 // 시트 기준(과거엔 실시간 위치로 추정했으나, 위경도 오기재로 오탐이 잦고 엑셀에
 // 이미 수기로 관리되는 동일한 목적의 명단이 있어 2026-10-02 엑셀 기준으로 통일).
-const SOH_PENDING_OUTBOUND = [{name:"BRUNEI PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ FUJAIRAH (ETA 12/14 2000)"}, {name:"BARBADOS PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"SHARJAH"}, {name:"PHILIPPINES PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ JUAYMAH (ETA 12/10 1100)"}, {name:"ALGERIA PROSPERITY",built:"2013",manager:"ESM",charterer:null,location:"→ SOHAR (ETA 12/16 0600)"}, {name:"PANAMA PROSPERITY",built:"2013",manager:"SYNERGY",charterer:null,location:"DRIFTING OFF ABU DHABI"}, {name:"INDONESIA PROSPERITY",built:"2005",manager:"CSM",charterer:null,location:"→ FUJAIRAH"}, {name:"SURINAME PROSPERITY",built:"2009",manager:"CSM",charterer:null,location:"→ FUJAIRAH (ETA 2026-12-13 15:00)"}, {name:"BAHAMAS PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"DRIFTING OFF RAS TANURA"}, {name:"BULGARIA PROSPERITY",built:"2008",manager:"FLEET",charterer:null,location:"DUBAI"}, {name:"DOMINICA PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"SHARJAH"}, {name:"FINLAND PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"GERMANY B",built:"2010",manager:"FLEET",charterer:null,location:"SHARJAH"}, {name:"MOROCCO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"→ BASRAH (ETA 2026-12-14 07:00)"}, {name:"PERU PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"SHARJAH"}, {name:"TONGA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"SHARJAH"}];
+const SOH_PENDING_OUTBOUND = [{name:"BRUNEI PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ FUJAIRAH (ETA 12/14 2000)"}, {name:"BARBADOS PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ FUJAIRAH (ETA 12/14 1900)"}, {name:"PHILIPPINES PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ JUAYMAH (ETA 12/10 1100)"}, {name:"ALGERIA PROSPERITY",built:"2013",manager:"ESM",charterer:null,location:"→ SOHAR (ETA 12/16 0600)"}, {name:"PANAMA PROSPERITY",built:"2013",manager:"SYNERGY",charterer:null,location:"DRIFTING OFF ABU DHABI"}, {name:"INDONESIA PROSPERITY",built:"2005",manager:"CSM",charterer:null,location:"→ FUJAIRAH"}, {name:"SURINAME PROSPERITY",built:"2009",manager:"CSM",charterer:null,location:"→ FUJAIRAH (ETA 2026-12-13 15:00)"}, {name:"BAHAMAS PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"DRIFTING OFF RAS TANURA"}, {name:"BULGARIA PROSPERITY",built:"2008",manager:"FLEET",charterer:null,location:"DUBAI"}, {name:"DOMINICA PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"SHARJAH"}, {name:"FINLAND PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"GERMANY B",built:"2010",manager:"FLEET",charterer:null,location:"SHARJAH"}, {name:"MOROCCO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"→ BASRAH (ETA 2026-12-14 07:00)"}, {name:"PERU PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"SHARJAH"}, {name:"TONGA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"SHARJAH"}];
 
 // 날짜별 선단 Laden/Ballast 척수 스냅샷 — auto_update.py가 매 실행마다
 // fleet_status_log.csv 전체 내용으로 이 배열을 재생성함 (하루 1건, 그날 마지막 실행값)
@@ -4371,6 +4371,8 @@ const SOH_DOC_FILES_LOCAL = {
   "ALGERIA PROSPERITY|1012|Crew List": "DOC-20261011-WA0001.pdf",
   "ALGERIA PROSPERITY|1122|Crew Consent": "OWNER - CREW CONSENT FORM - 27 CREW.pdf",
   "ALGERIA PROSPERITY|1122|Crew List": "ALGERIA PROSPERITY - CREW LIST.pdf",
+  "ALGERIA PROSPERITY|1210|Crew Consent": "OWNER - CREW CONSENT FORM - 27 CREW-1.pdf",
+  "ALGERIA PROSPERITY|1210|Crew List": "CREW LIST - ALGERIA PROSPERITY.pdf",
   "ANGOLA PROSPERITY|0813|Crew Consent": "ANGOLA PROSPERITY Crew Consent.pdf",
   "ANGOLA PROSPERITY|0813|Crew List": "ANGOLA PROSPERITY Crew List.pdf",
   "ANGOLA PROSPERITY|0824|Crew Consent": "Signed Individual Crew Consent Form dd 24-Aug-2026.pdf",
@@ -4385,6 +4387,8 @@ const SOH_DOC_FILES_LOCAL = {
   "ANGOLA PROSPERITY|1011|Crew List": "ANGOLA PROSPERITY CREW LIST (2).pdf",
   "ANGOLA PROSPERITY|1129|Crew Consent": "1.AGREE CREW_CONSENT_FORM_Individual_IBF_Warlike_HRA.pdf",
   "ANGOLA PROSPERITY|1129|Crew List": "GOF-01.2b - Crew List.pdf",
+  "ANGOLA PROSPERITY|1213|Crew Consent": "CREW_CONSENT_FORM_Individual_IBF_Warlike_HRA.pdf",
+  "ANGOLA PROSPERITY|1213|Crew List": "IMO CrewList - Departure Basrah.pdf",
   "BAHAMAS PROSPERITY|0810|Crew Consent": "ALL crew constant form 10-08-2026.pdf",
   "BAHAMAS PROSPERITY|0810|Crew List": "Bahamas Prosperity - Crew list (1).pdf",
   "BAHAMAS PROSPERITY|0818|Crew Consent": "Bahamas Prosperity - Crew consent.pdf",
@@ -4711,6 +4715,8 @@ const SOH_DOC_FILES_LOCAL = {
   "MALTA PROSPERITY|1123|Crew List": "Attachment 8 - Crew List (11).pdf",
   "MALTA PROSPERITY|1203|Crew Consent": "Attachment 9 - Crew Consent (15).pdf",
   "MALTA PROSPERITY|1203|Crew List": "Attachment 8 - Crew List (15).pdf",
+  "MALTA PROSPERITY|1213|Crew Consent": "Attachment 9 - Crew Consent (22).pdf",
+  "MALTA PROSPERITY|1213|Crew List": "Attachment 8 - Crew List (22).pdf",
   "MONACO PROSPERITY|0816|Crew Consent": "Crew Consent - Monaco Prosperity.pdf",
   "MONACO PROSPERITY|0816|Crew List": "Crew list - Monaco Prosperity.pdf",
   "MONACO PROSPERITY|0824|Crew Consent": "Crew consent (4).pdf",
@@ -4739,6 +4745,8 @@ const SOH_DOC_FILES_LOCAL = {
   "MONGOLIA PROSPERITY|1022|Crew List": "5 - FAL Form 5 - CREW LIST.pdf",
   "MONGOLIA PROSPERITY|1105|Crew Consent": "CREW CONSENT MONGOLIA PROSP 04 11 2026.pdf",
   "MONGOLIA PROSPERITY|1105|Crew List": "CRWE LIST MONGOLIA PROSPERITY 04 11 2026.pdf",
+  "MOROCCO PROSPERITY|1209|Crew Consent": "Attachment 9 - Crew Consent (7) (2).pdf",
+  "MOROCCO PROSPERITY|1209|Crew List": "Attachment 8 - Crew List (6).pdf",
   "MOZAMBIQUE B|0808|Crew Consent": "Attachment 9 - Crew consent.pdf",
   "MOZAMBIQUE B|0808|Crew List": "Attachment 8 - Crew list.pdf",
   "MOZAMBIQUE B|0818|Crew Consent": "Mozambique B - Crew consent.pdf",
@@ -4791,6 +4799,8 @@ const SOH_DOC_FILES_LOCAL = {
   "PANAMA PROSPERITY|1104|Crew List": "Panama Prosperity - Crew list.pdf",
   "PANAMA PROSPERITY|1121|Crew Consent": "CREW CONSENT FORM OUTBOUND SOH 21-11-2026.pdf",
   "PANAMA PROSPERITY|1121|Crew List": "Panama Prosperity - Crew List.pdf",
+  "PANAMA PROSPERITY|1210|Crew Consent": "CREW CONSENT FORM SOH INBOUND 10-12-2026.pdf",
+  "PANAMA PROSPERITY|1210|Crew List": "Crew list-8.pdf",
   "PERU PROSPERITY|0809|Crew Consent": "Crew Consent.pdf",
   "PERU PROSPERITY|0809|Crew List": "CREW LIST Peru Prosperity.pdf",
   "PERU PROSPERITY|0827|Crew Consent": "Vessel - Peru Prosperity - Crew Consent Form.pdf",
@@ -5043,6 +5053,8 @@ const SOH_DOC_FILES_GITHUB = {
   "ALGERIA PROSPERITY|1012|Crew List": "DOC-20261011-WA0001.pdf",
   "ALGERIA PROSPERITY|1122|Crew Consent": "OWNER - CREW CONSENT FORM - 27 CREW.pdf",
   "ALGERIA PROSPERITY|1122|Crew List": "ALGERIA PROSPERITY - CREW LIST.pdf",
+  "ALGERIA PROSPERITY|1210|Crew Consent": "OWNER - CREW CONSENT FORM - 27 CREW-1.pdf",
+  "ALGERIA PROSPERITY|1210|Crew List": "CREW LIST - ALGERIA PROSPERITY.pdf",
   "ANGOLA PROSPERITY|0813|Crew Consent": "ANGOLA PROSPERITY Crew Consent.pdf",
   "ANGOLA PROSPERITY|0813|Crew List": "ANGOLA PROSPERITY Crew List.pdf",
   "ANGOLA PROSPERITY|0824|Crew Consent": "Signed Individual Crew Consent Form dd 24-Aug-2026.pdf",
@@ -5057,6 +5069,8 @@ const SOH_DOC_FILES_GITHUB = {
   "ANGOLA PROSPERITY|1011|Crew List": "ANGOLA PROSPERITY CREW LIST (2).pdf",
   "ANGOLA PROSPERITY|1129|Crew Consent": "1.AGREE CREW_CONSENT_FORM_Individual_IBF_Warlike_HRA.pdf",
   "ANGOLA PROSPERITY|1129|Crew List": "GOF-01.2b - Crew List.pdf",
+  "ANGOLA PROSPERITY|1213|Crew Consent": "CREW_CONSENT_FORM_Individual_IBF_Warlike_HRA.pdf",
+  "ANGOLA PROSPERITY|1213|Crew List": "IMO CrewList - Departure Basrah.pdf",
   "BAHAMAS PROSPERITY|0810|Crew Consent": "ALL crew constant form 10-08-2026.pdf",
   "BAHAMAS PROSPERITY|0810|Crew List": "Bahamas Prosperity - Crew list (1).pdf",
   "BAHAMAS PROSPERITY|0818|Crew Consent": "Bahamas Prosperity - Crew consent.pdf",
@@ -5386,6 +5400,8 @@ const SOH_DOC_FILES_GITHUB = {
   "MALTA PROSPERITY|1123|Crew List": "Attachment 8 - Crew List (11).pdf",
   "MALTA PROSPERITY|1203|Crew Consent": "Attachment 9 - Crew Consent (15).pdf",
   "MALTA PROSPERITY|1203|Crew List": "Attachment 8 - Crew List (15).pdf",
+  "MALTA PROSPERITY|1213|Crew Consent": "Attachment 9 - Crew Consent (22).pdf",
+  "MALTA PROSPERITY|1213|Crew List": "Attachment 8 - Crew List (22).pdf",
   "MONACO PROSPERITY|0816|Crew Consent": "Crew Consent - Monaco Prosperity.pdf",
   "MONACO PROSPERITY|0816|Crew List": "Crew list - Monaco Prosperity.pdf",
   "MONACO PROSPERITY|0824|Crew Consent": "Crew consent (4).pdf",
@@ -5414,6 +5430,8 @@ const SOH_DOC_FILES_GITHUB = {
   "MONGOLIA PROSPERITY|1022|Crew List": "5 - FAL Form 5 - CREW LIST.pdf",
   "MONGOLIA PROSPERITY|1105|Crew Consent": "CREW CONSENT MONGOLIA PROSP 04 11 2026.pdf",
   "MONGOLIA PROSPERITY|1105|Crew List": "CRWE LIST MONGOLIA PROSPERITY 04 11 2026.pdf",
+  "MOROCCO PROSPERITY|1209|Crew Consent": "Attachment 9 - Crew Consent (7) (2).pdf",
+  "MOROCCO PROSPERITY|1209|Crew List": "Attachment 8 - Crew List (6).pdf",
   "MOZAMBIQUE B|0808|Crew Consent": "Attachment 9 - Crew consent.pdf",
   "MOZAMBIQUE B|0808|Crew List": "Attachment 8 - Crew list.pdf",
   "MOZAMBIQUE B|0818|Crew Consent": "Mozambique B - Crew consent.pdf",
@@ -5466,6 +5484,8 @@ const SOH_DOC_FILES_GITHUB = {
   "PANAMA PROSPERITY|1104|Crew List": "Panama Prosperity - Crew list.pdf",
   "PANAMA PROSPERITY|1121|Crew Consent": "CREW CONSENT FORM OUTBOUND SOH 21-11-2026.pdf",
   "PANAMA PROSPERITY|1121|Crew List": "Panama Prosperity - Crew List.pdf",
+  "PANAMA PROSPERITY|1210|Crew Consent": "CREW CONSENT FORM SOH INBOUND 10-12-2026.pdf",
+  "PANAMA PROSPERITY|1210|Crew List": "Crew list-8.pdf",
   "PERU PROSPERITY|0809|Crew Consent": "Crew Consent.pdf",
   "PERU PROSPERITY|0809|Crew List": "CREW LIST Peru Prosperity.pdf",
   "PERU PROSPERITY|0827|Crew Consent": "Vessel - Peru Prosperity - Crew Consent Form.pdf",
