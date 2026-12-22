@@ -1074,7 +1074,8 @@
     :is(#noonTable, #particularsTable, #sohTable) tr.m-card:not(.m-open) > td.m-k:not(.m-k0)::before { content: "· "; }
     :is(#noonTable, #particularsTable, #sohTable) tr.m-card.m-open > td:not(.m-t):not(.nil):not([data-l=""]):not([data-l="#"]) { display: flow-root; flex: 1 1 100%;
       padding: 5px 0; border-top: 1px solid var(--border); text-align: right; }
-    :is(#noonTable, #particularsTable, #sohTable) tr.m-card.m-open > td::before { content: attr(data-l); float: left; margin-right: 12px; color: var(--text-secondary);
+    :is(#noonTable, #particularsTable, #sohTable) tr.m-card.m-open > td.m-t { padding-bottom: 4px; }
+    :is(#noonTable, #particularsTable, #sohTable) tr.m-card.m-open > td::before { content: attr(data-l); float: left; margin-right: 12px; font-family: system-ui, "Malgun Gothic", sans-serif; letter-spacing: 0; color: var(--text-secondary);
       font-size: 11.5px; font-weight: 600; text-align: left; }
     :is(#noonTable, #particularsTable, #sohTable) tr.m-card.m-open > td.m-t::before { content: none; }
     #sohTable tr.soh-detail-row { display: block; margin: -4px 0 8px; }
