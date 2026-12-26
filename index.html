@@ -2052,6 +2052,7 @@ const SOH_TRANSIT_LOG = [
   {date:"2026-12-24",vessel:"MONGOLIA PROSPERITY",direction:"EASTBOUND(출항)",source:"mail",built:"2009",manager:"FLEET",sire:"DISCHARGE",waypoints:[{point:"CP-A",time:"12/24 0700LT (0300GMT)"},{point:"CP-S",time:"12/24 0906LT (0506GMT)"},{point:"CP-D",time:"12/24 1040LT (0640GMT)"},{point:"CP-H",time:"12/24 1252LT (0852GMT)"},{point:"CP-Z",time:"12/24 1445LT (1045GMT)"}]},
   {date:"2026-12-24",vessel:"MALTA PROSPERITY",direction:"WESTBOUND(입항)",source:"mail",built:"2009",manager:"FLEET",sire:"DISCHARGE",waypoints:[{point:"CP-Z",time:"12/24 0710LT (0310GMT)"},{point:"CP-H",time:"12/24 0840LT (0440GMT)"},{point:"CP-D",time:"12/24 1012LT (0612GMT)"},{point:"CP-S",time:"12/24 1120LT (0720GMT)"},{point:"CP-A",time:"12/24 1245LT (0845GMT)"}]},
   {date:"2026-12-25",vessel:"SWEDEN PROSPERITY",direction:"WESTBOUND(입항)",source:"mail",built:"2012",manager:"CSM",sire:"DISCHARGE",waypoints:[{point:"CP-Z",time:"12/25 0700LT (0300GMT)"},{point:"CP-H",time:"12/25 0838LT (0438GMT)"},{point:"CP-D",time:"12/25 1010LT (0610GMT)"},{point:"CP-S",time:"12/25 1130LT (0730GMT)"},{point:"CP-A",time:"12/25 1300LT (0900GMT)"}]},
+  {date:"2026-12-26",vessel:"BARBADOS PROSPERITY",direction:"WESTBOUND(입항)",source:"mail",built:"2010",manager:"FLEET",sire:"DISCHARGE",waypoints:[{point:"CP-Z",time:"12/26 0535LT (0135GMT)"},{point:"CP-H",time:"12/26 0710LT (0310GMT)"},{point:"CP-D",time:"12/26 0900LT (0500GMT)"},{point:"CP-S",time:"12/26 1000LT (0600GMT)"},{point:"CP-A",time:"12/26 1125LT (0725GMT)"}]},
 ];
 
 // 예정 INBOUND 선박 리스트 — "호르무즈 통항 PLAN" 엑셀의 "호르무즈 IN" 시트에서
@@ -2061,14 +2062,14 @@ const SOH_TRANSIT_LOG = [
 // 각 항목: {name, built, manager, charterer, location} - 엑셀의
 // BUILT/MANAGER/용선주/현위치 열 그대로 (Cargo Status는 운항레포트가 더 최신이라
 // VESSELS의 ballast를 이름으로 매칭해서 씀 - buildSohPendingLists() 참고).
-const SOH_PENDING_INBOUND = [{name:"PANAMA PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"FUJAIRAH"}, {name:"DUBAI ENERGY",built:"2013",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"INDONESIA PROSPERITY",built:"2013",manager:"CSM",charterer:null,location:"KHOR FAKKAN"}, {name:"MADAGASCAR PROSPERITY",built:"2012",manager:"SYNERGY",charterer:null,location:"FUJAIRAH"}, {name:"MONGOLIA PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"FUJAIRAH"}, {name:"NORTH LOYALTY",built:"2012",manager:"CSM",charterer:null,location:"FUJAIRAH"}, {name:"EAST LOYALTY",built:"2011",manager:"FLEET",charterer:null,location:"FUJAIRAH"}, {name:"SINGAPORE ENERGY",built:"2011",manager:"SYNERGY",charterer:null,location:"→ 항해 중"}, {name:"SENEGAL PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"SHINAS"}, {name:"GHANA PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"SOHAR"}, {name:"CHILE PROSPERITY",built:"2019",manager:"CSM",charterer:null,location:"SOHAR"}, {name:"MOROCCO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"SOHAR"}, {name:"BRUNEI PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"SOHAR"}, {name:"TANZANIA PROSPERITY",built:"2010",manager:"SYNERGY",charterer:null,location:"SOHAR"}, {name:"ALGERIA PROSPERITY",built:"2012",manager:"ESM",charterer:null,location:"SOHAR"}, {name:"ECUADOR PROSPERITY",built:"2006",manager:"FLEET",charterer:null,location:"→ RAS MARKAZ, OMAN (ETA 12/27 1200)"}, {name:"GUINEA BISSAU",built:"2011",manager:"SYNERGY",charterer:null,location:"→ KOCHI (ETA 12/28 )"}, {name:"BAHAMAS PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"→ VADINAR (ETA 12/27 0200)"}, {name:"GUYANA PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ VISHAKHAPATNAM, INDIA (ETA 1/2 )"}, {name:"PLATA LUCKY",built:"2009",manager:"ANGLO E",charterer:null,location:"SIC CODE DRIFTING"}, {name:"SUDAN PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"→ FUJAIRAH (ETA 12/28 0800)"}, {name:"PLATA CARRIER",built:"2008",manager:"ANGLO E",charterer:null,location:"FUJAIRAH DRIFTING"}, {name:"TONGA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"MUNDRA"}, {name:"ROBERTA B",built:"2012",manager:"V.SHIPS UK",charterer:null,location:null}, {name:"SAMOA PROSPERITY",built:"2006",manager:"ESM",charterer:null,location:"→ PARADIP (ETA 12/31 2200)"}, {name:"SPAIN B",built:"2016",manager:"CSM",charterer:null,location:"→ (FOR ORDER)"}, {name:"SINGAPORE PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"→ RAS TANURA (ETA 1/2 )"}, {name:"ESTONIA PROSPERITY",built:"2008",manager:"SYNERGY",charterer:null,location:"→ FUJAIRAH (ETA 2026-12-29 17:00)"}, {name:"SURINAME PROSPERITY",built:"2009",manager:"CSM",charterer:null,location:"→ PARADIP (ETA 12/22 0001)"}, {name:"PHILIPPINES PROSPERITY",built:"2011",manager:"FLEET",charterer:null,location:"→ YINGKOU, CHINA"}, {name:"BANGLADESH PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ FUJAIRAH (ETA 2027-01-02 12:00)"}, {name:"RIO DE JANEIRO ENERGY",built:"2011",manager:"FLEET",charterer:null,location:"→ CILACAP (TJILATJAP) (ETA 2026-12-28 14:00)"}, {name:"IVORY COAST PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"→ DAESAN (ETA 2027-01-14 07:00)"}, {name:"CONGO PROSPERITY",built:"2017",manager:"CSM",charterer:null,location:null}, {name:"COSTA RICA PROSPERITY",built:"2012",manager:"WAH KWONG",charterer:null,location:"→ SINGAPORE (ETA 2026-12-26 12:00)"}, {name:"COLOMBIA PROSPERITY",built:"2016",manager:"FLEET",charterer:null,location:"→ 항해 중"}, {name:"SOUTH AFRICA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"YANTAI"}, {name:"MONACO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"→ QINGDAO (ETA 2026-12-28 18:00)"}, {name:"FIJI PROSPERITY",built:"2017",manager:"CSM",charterer:null,location:"→ QINGDAO (ETA 2026-12-25 16:00)"}, {name:"MYANMAR PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"→ FUJAIRAH (ETA 1/8 1900)"}, {name:"SRI LANKA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"→ ZHOUSHAN PBG, CHINA (ETA 12/29 0600)"}, {name:"JAMAICA PROSPERITY",built:"2012",manager:"CSM",charterer:null,location:null}, {name:"CROATIA PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ LIANYUNGANG (ETA 2026-12-28 21:00)"}, {name:"KENYA B",built:"2015",manager:"CSM",charterer:null,location:"→ SUEZ CANAL (ETA 2026-12-31 08:00)"}, {name:"PORTUGAL PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"ULSAN"}, {name:"GABON PROSPERITY",built:"2013",manager:"SYNERGY",charterer:null,location:"FREEPORT"}];
+const SOH_PENDING_INBOUND = [{name:"PANAMA PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"FUJAIRAH"}, {name:"DUBAI ENERGY",built:"2013",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"INDONESIA PROSPERITY",built:"2013",manager:"CSM",charterer:null,location:"KHOR FAKKAN"}, {name:"MADAGASCAR PROSPERITY",built:"2012",manager:"SYNERGY",charterer:null,location:"FUJAIRAH"}, {name:"MONGOLIA PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"FUJAIRAH"}, {name:"NORTH LOYALTY",built:"2012",manager:"CSM",charterer:null,location:"FUJAIRAH"}, {name:"EAST LOYALTY",built:"2011",manager:"FLEET",charterer:null,location:"FUJAIRAH"}, {name:"SINGAPORE ENERGY",built:"2011",manager:"SYNERGY",charterer:null,location:"→ 항해 중"}, {name:"SENEGAL PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"SHINAS"}, {name:"GHANA PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"SOHAR"}, {name:"CHILE PROSPERITY",built:"2019",manager:"CSM",charterer:null,location:"SOHAR"}, {name:"MOROCCO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"SOHAR"}, {name:"BRUNEI PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"SOHAR"}, {name:"TANZANIA PROSPERITY",built:"2010",manager:"SYNERGY",charterer:null,location:"SOHAR"}, {name:"ALGERIA PROSPERITY",built:"2012",manager:"ESM",charterer:null,location:"SOHAR"}, {name:"ECUADOR PROSPERITY",built:"2006",manager:"FLEET",charterer:null,location:"→ RAS MARKAZ, OMAN (ETA 12/27 1200)"}, {name:"GUINEA BISSAU",built:"2011",manager:"SYNERGY",charterer:null,location:"→ KOCHI (ETA 12/28 )"}, {name:"BAHAMAS PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"→ VADINAR (ETA 12/27 0200)"}, {name:"GUYANA PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ VISHAKHAPATNAM, INDIA (ETA 1/2 )"}, {name:"PLATA LUCKY",built:"2009",manager:"ANGLO E",charterer:null,location:"SIC CODE DRIFTING"}, {name:"SUDAN PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"→ FUJAIRAH (ETA 12/28 0800)"}, {name:"PLATA CARRIER",built:"2008",manager:"ANGLO E",charterer:null,location:"FUJAIRAH DRIFTING"}, {name:"TONGA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"MUNDRA"}, {name:"ROBERTA B",built:"2012",manager:"V.SHIPS UK",charterer:null,location:null}, {name:"SAMOA PROSPERITY",built:"2006",manager:"ESM",charterer:null,location:"→ PARADIP (ETA 12/31 2200)"}, {name:"SPAIN B",built:"2016",manager:"CSM",charterer:null,location:"→ (FOR ORDER)"}, {name:"SINGAPORE PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"→ RAS TANURA (ETA 1/2 )"}, {name:"SURINAME PROSPERITY",built:"2009",manager:"CSM",charterer:null,location:"→ PARADIP (ETA 12/22 0001)"}, {name:"ESTONIA PROSPERITY",built:"2008",manager:"SYNERGY",charterer:null,location:"→ FUJAIRAH (ETA 2026-12-29 17:00)"}, {name:"PHILIPPINES PROSPERITY",built:"2011",manager:"FLEET",charterer:null,location:"→ YINGKOU, CHINA"}, {name:"BANGLADESH PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ FUJAIRAH (ETA 2027-01-02 12:00)"}, {name:"RIO DE JANEIRO ENERGY",built:"2011",manager:"FLEET",charterer:null,location:"→ CILACAP (TJILATJAP) (ETA 2026-12-28 14:00)"}, {name:"IVORY COAST PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"→ DAESAN (ETA 2027-01-14 07:00)"}, {name:"CONGO PROSPERITY",built:"2017",manager:"CSM",charterer:null,location:null}, {name:"COSTA RICA PROSPERITY",built:"2012",manager:"WAH KWONG",charterer:null,location:"→ SINGAPORE (ETA 2026-12-26 12:00)"}, {name:"COLOMBIA PROSPERITY",built:"2016",manager:"FLEET",charterer:null,location:"→ 항해 중"}, {name:"SOUTH AFRICA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"YANTAI"}, {name:"MONACO PROSPERITY",built:"2013",manager:"FLEET",charterer:null,location:"→ QINGDAO (ETA 2026-12-28 18:00)"}, {name:"FIJI PROSPERITY",built:"2017",manager:"CSM",charterer:null,location:"→ QINGDAO (ETA 2026-12-25 16:00)"}, {name:"MYANMAR PROSPERITY",built:"2007",manager:"FLEET",charterer:null,location:"→ FUJAIRAH (ETA 1/8 1900)"}, {name:"SRI LANKA PROSPERITY",built:"2011",manager:"CSM",charterer:null,location:"→ ZHOUSHAN PBG, CHINA (ETA 12/29 0600)"}, {name:"JAMAICA PROSPERITY",built:"2012",manager:"CSM",charterer:null,location:null}, {name:"CROATIA PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ LIANYUNGANG (ETA 2026-12-28 21:00)"}, {name:"KENYA B",built:"2015",manager:"CSM",charterer:null,location:"→ SUEZ CANAL (ETA 2026-12-31 08:00)"}, {name:"PORTUGAL PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"ULSAN"}, {name:"GABON PROSPERITY",built:"2013",manager:"SYNERGY",charterer:null,location:"FREEPORT"}];
 
 // "호르무즈 OUT" 시트에서 뽑은 예정 OUTBOUND 선박(이름/BLT/MANAGER/용선주/현위치)
 // 리스트 - SOH_PENDING_INBOUND와 대칭 구조(이력 아님, 매번 현재 시점 스냅샷).
 // import_soh_plan_excel.py가 매번 통째로 갈아끼움. 명단 멤버십 자체도 이제 이
 // 시트 기준(과거엔 실시간 위치로 추정했으나, 위경도 오기재로 오탐이 잦고 엑셀에
 // 이미 수기로 관리되는 동일한 목적의 명단이 있어 2026-10-02 엑셀 기준으로 통일).
-const SOH_PENDING_OUTBOUND = [{name:"PALAU PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"→ FUJAIRAH (ETA 12/27 1900)"}, {name:"KUWAIT PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ SOHAR (ETA 12/28 1900)"}, {name:"MOZAMBIQUE B",built:"2015",manager:"FLEET",charterer:null,location:"RAS TANURA"}, {name:"ANGOLA PROSPERITY",built:"2021",manager:"CSM",charterer:null,location:"RAS TANURA"}, {name:"BELGIUM B",built:"2016",manager:"CSM",charterer:null,location:"RAS TANURA"}, {name:"BULGARIA PROSPERITY",built:"2008",manager:"FLEET",charterer:null,location:"DUBAI"}, {name:"DOMINICA PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"SHARJAH"}, {name:"FINLAND PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"GERMANY B",built:"2010",manager:"FLEET",charterer:null,location:"SHARJAH"}, {name:"MALAYSIA PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"MALTA PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"→ RAS TANURA (ETA 12/26 0300)"}, {name:"PERU PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"SHARJAH"}, {name:"SWEDEN PROSPERITY",built:"2012",manager:"CSM",charterer:null,location:"→ RAS TANURA (ETA 12/26 2000)"}, {name:"THAILAND PROSPERITY",built:"2011",manager:"FLEET",charterer:null,location:"AL SHAHEEN"}];
+const SOH_PENDING_OUTBOUND = [{name:"PALAU PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"→ FUJAIRAH (ETA 12/27 1900)"}, {name:"KUWAIT PROSPERITY",built:"2016",manager:"CSM",charterer:null,location:"→ SOHAR (ETA 12/28 1900)"}, {name:"MOZAMBIQUE B",built:"2015",manager:"FLEET",charterer:null,location:"RAS TANURA"}, {name:"ANGOLA PROSPERITY",built:"2021",manager:"CSM",charterer:null,location:"RAS TANURA"}, {name:"BARBADOS PROSPERITY",built:"2010",manager:"FLEET",charterer:null,location:"→ SHARJAH"}, {name:"BELGIUM B",built:"2016",manager:"CSM",charterer:null,location:"RAS TANURA"}, {name:"BULGARIA PROSPERITY",built:"2008",manager:"FLEET",charterer:null,location:"DUBAI"}, {name:"DOMINICA PROSPERITY",built:"2011",manager:"ANGLO E",charterer:null,location:"SHARJAH"}, {name:"FINLAND PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"GERMANY B",built:"2010",manager:"FLEET",charterer:null,location:"SHARJAH"}, {name:"MALAYSIA PROSPERITY",built:"2011",manager:"SYNERGY",charterer:null,location:"DUBAI"}, {name:"MALTA PROSPERITY",built:"2009",manager:"FLEET",charterer:null,location:"→ RAS TANURA (ETA 12/26 0300)"}, {name:"PERU PROSPERITY",built:"2009",manager:"SYNERGY",charterer:null,location:"SHARJAH"}, {name:"SWEDEN PROSPERITY",built:"2012",manager:"CSM",charterer:null,location:"→ RAS TANURA (ETA 12/26 2000)"}, {name:"THAILAND PROSPERITY",built:"2011",manager:"FLEET",charterer:null,location:"AL SHAHEEN"}];
 
 // 날짜별 선단 Laden/Ballast 척수 스냅샷 — auto_update.py가 매 실행마다
 // fleet_status_log.csv 전체 내용으로 이 배열을 재생성함 (하루 1건, 그날 마지막 실행값)
@@ -4500,6 +4501,8 @@ const SOH_DOC_FILES_LOCAL = {
   "BARBADOS PROSPERITY|1208|Crew List": "Attachment 8 - Crew List (21).pdf",
   "BARBADOS PROSPERITY|1214|Crew Consent": "Attachment 9 - Crew Consent (25).pdf",
   "BARBADOS PROSPERITY|1214|Crew List": "Attachment 8 - Crew List (25).pdf",
+  "BARBADOS PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent (2).pdf",
+  "BARBADOS PROSPERITY|1226|Crew List": "Attachment 8 - Crew List.pdf",
   "BELGIUM B|1012|Crew Consent": "BELGIUM B Crew Concent form.pdf",
   "BELGIUM B|1012|Crew List": "BELGIUM_B GOF-01.2b - Crew List 30.09.26 org.pdf",
   "BELGIUM B|1019|Crew Consent": "BELGIUM B CONSENT LETTER 15.10.2026 RESIZED(1).pdf",
@@ -4520,6 +4523,8 @@ const SOH_DOC_FILES_LOCAL = {
   "BRAZIL PROSPERITY|1103|Crew List": "FAL FORM 5 Departure Crew List - MT Brazil Prosperity (1).pdf",
   "BRAZIL PROSPERITY|1217|Crew Consent": "Attachment 9 - Crew Consent (29).pdf",
   "BRAZIL PROSPERITY|1217|Crew List": "Attachment 8 - Crew List (29).pdf",
+  "BRAZIL PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent 복사.pdf",
+  "BRAZIL PROSPERITY|1226|Crew List": "Attachment 8 - Crew List 복사.pdf",
   "BRUNEI PROSPERITY|0811|Crew Consent": "Crew consent (1).pdf",
   "BRUNEI PROSPERITY|0811|Crew List": "CREW LIST _TEAM A.pdf",
   "BRUNEI PROSPERITY|0923|Crew Consent": "Brunei Prosperity - Crew consent.pdf",
@@ -4642,6 +4647,8 @@ const SOH_DOC_FILES_LOCAL = {
   "EGYPT PROSPERITY|1207|Crew List": "Attachment 8 - Crew List (17).pdf",
   "EGYPT PROSPERITY|1218|Crew Consent": "Attachment 9 - Crew Consent (31).pdf",
   "EGYPT PROSPERITY|1218|Crew List": "Attachment 8 - Crew List (31).pdf",
+  "EGYPT PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent 복사 (2).pdf",
+  "EGYPT PROSPERITY|1226|Crew List": "Attachment 8 - Crew List 복사 (2).pdf",
   "ESTONIA PROSPERITY|1012|Crew Consent": "Estonia Prosperity - Crew Consent Form.pdf",
   "ESTONIA PROSPERITY|1012|Crew List": "5. CREW LIST.pdf",
   "ESTONIA PROSPERITY|1028|Crew Consent": "ESTONIA PROSPERITY- Crew Consent Form.pdf",
@@ -5165,7 +5172,9 @@ const SOH_DOC_FILES_LOCAL = {
   "VIETNAM PROSPERITY|1108|Crew Consent": "Crew Consent 04-11-2026.pdf",
   "VIETNAM PROSPERITY|1108|Crew List": "GOF-01 2b - Crew List, Vietnam Prosperity  (2).pdf",
   "VIETNAM PROSPERITY|1114|Crew Consent": "Crew Consent 09-11-2026.pdf",
-  "VIETNAM PROSPERITY|1114|Crew List": "VIETNAM PROSPERITY CL.pdf"
+  "VIETNAM PROSPERITY|1114|Crew List": "VIETNAM PROSPERITY CL.pdf",
+  "VIETNAM PROSPERITY|1226|Crew Consent": "Crew Consent 10-12-2026.pdf",
+  "VIETNAM PROSPERITY|1226|Crew List": "GOF-01 2b - Crew List, Vietnam Prosperity  1 (1).pdf"
 };
 const SOH_DOC_FILES_GITHUB = {
   "ALGERIA PROSPERITY|0810|Crew Consent": "Crew consent Algeria Prosperity_20260810 (1).pdf",
@@ -5248,6 +5257,8 @@ const SOH_DOC_FILES_GITHUB = {
   "BARBADOS PROSPERITY|1208|Crew List": "Attachment 8 - Crew List (21).pdf",
   "BARBADOS PROSPERITY|1214|Crew Consent": "Attachment 9 - Crew Consent (25).pdf",
   "BARBADOS PROSPERITY|1214|Crew List": "Attachment 8 - Crew List (25).pdf",
+  "BARBADOS PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent (2).pdf",
+  "BARBADOS PROSPERITY|1226|Crew List": "Attachment 8 - Crew List.pdf",
   "BELGIUM B|1012|Crew Consent": "BELGIUM B Crew Concent form.pdf",
   "BELGIUM B|1012|Crew List": "BELGIUM_B GOF-01.2b - Crew List 30.09.26 org.pdf",
   "BELGIUM B|1019|Crew Consent": "BELGIUM B CONSENT LETTER 15.10.2026 RESIZED(1).pdf",
@@ -5268,6 +5279,8 @@ const SOH_DOC_FILES_GITHUB = {
   "BRAZIL PROSPERITY|1103|Crew List": "FAL FORM 5 Departure Crew List - MT Brazil Prosperity (1).pdf",
   "BRAZIL PROSPERITY|1217|Crew Consent": "Attachment 9 - Crew Consent (29).pdf",
   "BRAZIL PROSPERITY|1217|Crew List": "Attachment 8 - Crew List (29).pdf",
+  "BRAZIL PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent 복사.pdf",
+  "BRAZIL PROSPERITY|1226|Crew List": "Attachment 8 - Crew List 복사.pdf",
   "BRUNEI PROSPERITY|0811|Crew Consent": "Crew consent (1).pdf",
   "BRUNEI PROSPERITY|0811|Crew List": "CREW LIST _TEAM A.pdf",
   "BRUNEI PROSPERITY|0923|Crew Consent": "Brunei Prosperity - Crew consent.pdf",
@@ -5392,6 +5405,8 @@ const SOH_DOC_FILES_GITHUB = {
   "EGYPT PROSPERITY|1207|Crew List": "Attachment 8 - Crew List (17).pdf",
   "EGYPT PROSPERITY|1218|Crew Consent": "Attachment 9 - Crew Consent (31).pdf",
   "EGYPT PROSPERITY|1218|Crew List": "Attachment 8 - Crew List (31).pdf",
+  "EGYPT PROSPERITY|1226|Crew Consent": "Attachment 9 - Crew Consent 복사 (2).pdf",
+  "EGYPT PROSPERITY|1226|Crew List": "Attachment 8 - Crew List 복사 (2).pdf",
   "ESTONIA PROSPERITY|1012|Crew Consent": "Estonia Prosperity - Crew Consent Form.pdf",
   "ESTONIA PROSPERITY|1012|Crew List": "5. CREW LIST.pdf",
   "ESTONIA PROSPERITY|1028|Crew Consent": "ESTONIA PROSPERITY- Crew Consent Form.pdf",
@@ -5924,7 +5939,9 @@ const SOH_DOC_FILES_GITHUB = {
   "VIETNAM PROSPERITY|1108|Crew Consent": "Crew Consent 04-11-2026.pdf",
   "VIETNAM PROSPERITY|1108|Crew List": "GOF-01 2b - Crew List, Vietnam Prosperity  (2).pdf",
   "VIETNAM PROSPERITY|1114|Crew Consent": "Crew Consent 09-11-2026.pdf",
-  "VIETNAM PROSPERITY|1114|Crew List": "VIETNAM PROSPERITY CL.pdf"
+  "VIETNAM PROSPERITY|1114|Crew List": "VIETNAM PROSPERITY CL.pdf",
+  "VIETNAM PROSPERITY|1226|Crew Consent": "Crew Consent 10-12-2026.pdf",
+  "VIETNAM PROSPERITY|1226|Crew List": "GOF-01 2b - Crew List, Vietnam Prosperity  1 (1).pdf"
 };
 
 // 이 페이지가 어떻게 열렸는지에 따라 두 곳 중 하나로 연결한다:
